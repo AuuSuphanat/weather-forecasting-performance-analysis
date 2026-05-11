@@ -6,9 +6,7 @@
 - Suphanat Rojsiristith​
 ## Data
 
-The dataset `illinois_weather_records_2020_2025.csv` is not included in this repository due to its large size (over 300 MB). To obtain the data:
-
-1. Download the Illinois weather records for 2020-2025 from [source URL or description].
+1. Download the Illinois weather records for 2020-2025 from the Illinois State Water Survey or relevant public data source.
 2. Place the file in the project root directory as `illinois_weather_records_2020_2025.csv`.
 
 ## Input CSV format
